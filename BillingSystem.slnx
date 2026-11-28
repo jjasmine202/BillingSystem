@@ -1,3 +1,7 @@
 <Solution>
   <Project Path="BillingSystem/BillingSystem.csproj" />
+  <Project Path="BillingSystemAPI/BillingSystemAPI.csproj" Id="281e37a9-a9bb-4cd1-a92d-a062f4dab2b4" />
+  <Project Path="BillingSystemMobile/BillingSystemMobile.csproj">
+    <Deploy Solution="Debug|*" />
+  </Project>
 </Solution>
